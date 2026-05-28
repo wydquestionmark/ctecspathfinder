@@ -1,6 +1,6 @@
 const questions = [
   {
-    "question": "You\u2019re helping to build a wooden shed in your backyard. What role would you take?",
+    "question": "You\u2019re helping to build a giant wooden shed in your backyard. What role would you take?",
     "choices": [
       {
         "text": "Cut and measure wood panels",
@@ -11,14 +11,14 @@ const questions = [
         "points": 2
       },
       {
-        "text": "Design a floorplan for the shed",
+        "text": "Design a giant floorplan for the shed",
         "trades": [
           "Graphic Design"
         ],
         "points": 1
       },
       {
-        "text": "Wire the shed for lighting",
+        "text": "Wire the giant shed for lighting",
         "trades": [
           "Electrical"
         ],
